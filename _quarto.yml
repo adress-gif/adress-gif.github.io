@@ -12,6 +12,9 @@ website:
         text: Home
       - about.qmd
       - courses.qmd
+      text: " "
+      icon: house-door-fill
+
 
 format:
   html:
