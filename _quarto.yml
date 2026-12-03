@@ -9,11 +9,10 @@ website:
     search: true
     left:
       - href: index.qmd
-        text: Home
+        text: " "
+        icon: house-door-fill
       - about.qmd
       - courses.qmd
-      text: " "
-      icon: house-door-fill
 
 
 format:
