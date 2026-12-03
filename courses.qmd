@@ -1,0 +1,11 @@
+---
+title: "Courses"
+date-modified: last-modified
+---
+## Current Courses Being Taken
+- STAT 545A & B
+- CIVL 582
+- CIVL 585
+
+## Past Courses Taken
+Civil engineering courses.

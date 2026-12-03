@@ -9,11 +9,11 @@ about:
       href: https://github.com/adress-gif
 ---
 
-\*Graduate Student in Department of Civil Engineering\*
+*Graduate Student in Department of Civil Engineering*
 
 University of British Columbia
 
-\## Education
+## Education
 
 Masters of Applied Science in Civil Engineering, UBC \| 2026 - 2028
 

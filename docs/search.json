@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "Aislinn Dressler",
     "section": "",
-    "text": "*Graduate Student in Department of Civil Engineering*\nUniversity of British Columbia\n## Education\nMasters of Applied Science in Civil Engineering, UBC | 2026 - 2028\nBachelor of Civil Engineering, UVic | 2021 - 2026"
+    "text": "Graduate Student in Department of Civil Engineering\nUniversity of British Columbia"
   },
   {
     "objectID": "about.html",
@@ -12,5 +12,33 @@
     "title": "About",
     "section": "",
     "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Aislinn Dressler",
+    "section": "Education",
+    "text": "Education\nMasters of Applied Science in Civil Engineering, UBC | 2026 - 2028\nBachelor of Civil Engineering, UVic | 2021 - 2026"
+  },
+  {
+    "objectID": "courses.html",
+    "href": "courses.html",
+    "title": "Courses",
+    "section": "",
+    "text": "STAT 545A & B\nCIVL 582\nCIVL 585"
+  },
+  {
+    "objectID": "courses.html#current-courses-being-taken",
+    "href": "courses.html#current-courses-being-taken",
+    "title": "Courses",
+    "section": "",
+    "text": "STAT 545A & B\nCIVL 582\nCIVL 585"
+  },
+  {
+    "objectID": "courses.html#past-courses-taken",
+    "href": "courses.html#past-courses-taken",
+    "title": "Courses",
+    "section": "Past Courses Taken",
+    "text": "Past Courses Taken\nCivil engineering courses."
   }
 ]
