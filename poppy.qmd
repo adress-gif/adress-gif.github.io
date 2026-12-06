@@ -1,0 +1,19 @@
+---
+title: "My Dog"
+about:
+  template: jolla
+  image: images/poppy.jpeg
+---
+
+## Poppy
+
+This is a picture of my dog Poppy! The following are some things about her:
+
+| Characteristic | Value |
+|----|----|
+| Breed | Portuguese waterdog |
+| Weight | Approximately 40 pounds |
+| Favourite Food | Anything she can eat |
+| Favourite Thing to Do | Follow my mom around the house and stare longingly at her |
+| Favourite Person | My mom |
+| Things she dislikes | Lemons, limes, lettuce (somewhat) |

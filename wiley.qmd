@@ -1,0 +1,19 @@
+---
+title: "My Nana's Dog"
+about:
+  template: jolla
+  image: images/wiley.jpeg
+---
+
+## Wiley
+
+This is a picture of my Nana's dog Wiley! The following are some things about him:
+
+| Characteristic        | Value                                    |
+|-----------------------|------------------------------------------|
+| Breed                 | From the shelter so slightly unclear     |
+| Weight                | Approximately 15 pounds                  |
+| Favourite Food        | Food that my Nana eats                   |
+| Favourite Thing to Do | Lay next to my Nana and bark at the door |
+| Favourite Person      | My Nana                                  |
+| Things she dislikes   | Bikes                                    |

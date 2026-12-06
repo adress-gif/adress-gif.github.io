@@ -3,7 +3,7 @@ project:
   output-dir: docs
 
 website:
-  title: "Aislinn Dressler"
+  title: "A Dressler"
   navbar:
     background: primary
     search: true
@@ -13,6 +13,17 @@ website:
         icon: house-door-fill
       - about.qmd
       - courses.qmd
+      - sidebar:pets
+
+  sidebar:
+    - id: pets
+      title: "Pets"
+      style: "docked"
+      background: light
+      collapse-level: 2
+      contents:
+        - poppy.qmd
+        - wiley.qmd
 
 
 format:
