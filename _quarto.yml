@@ -12,7 +12,6 @@ website:
       - href: index.qmd
         text: " "
         icon: house-door-fill
-      - about.qmd
       - courses.qmd
       - sidebar:pets
     right:
