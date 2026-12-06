@@ -4,7 +4,7 @@ project:
 
 website:
   title: "A Dressler"
-  favicon: letterA.png
+  favicon: images/letterA.png
   navbar:
     background: primary
     search: true
