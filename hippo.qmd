@@ -1,0 +1,13 @@
+---
+title: "Hippo (Moo Deng)"
+image: images/hippo.jpeg
+about:
+  template: jolla
+  image: images/hippo.jpeg
+---
+
+## Moo Deng
+
+This is a picture of the famous hippo Moo Deng who lives in Thailand!
+
+Her name means 'bouncy pork' or 'bouncy pig.'

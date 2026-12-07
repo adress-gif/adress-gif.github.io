@@ -2,7 +2,7 @@
 title: "Aislinn Dressler"
 about:
   template: jolla
-  image: cuteAnimals/images/avatar.png
+  image: images/avatar.png
   links:
     - icon: github
       text: Github
