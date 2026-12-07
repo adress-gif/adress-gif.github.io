@@ -1,5 +1,6 @@
 project:
   type: website
+  resources: "cuteAnimals/images/**"
   output-dir: docs
 
 website:
@@ -13,6 +14,7 @@ website:
         text: " "
         icon: house-door-fill
       - courses.qmd
+      - cuteAnimals.qmd
       - sidebar:pets
     right:
       - href: "https://github.com/adress-gif/adress-gif.github.io"
@@ -26,8 +28,8 @@ website:
       background: light
       collapse-level: 2
       contents:
-        - poppy.qmd
-        - wiley.qmd
+        - cuteAnimals/poppy.qmd
+        - cuteAnimals/wiley.qmd
 
 
 format:

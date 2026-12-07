@@ -7,7 +7,9 @@ about:
 
 ## Wiley
 
-This is a picture of my Nana's dog Wiley! The following are some things about him:
+This is a picture of my Nana's dog Wiley!
+
+The following are some things about him:
 
 | Characteristic        | Value                                    |
 |-----------------------|------------------------------------------|
@@ -16,7 +18,7 @@ This is a picture of my Nana's dog Wiley! The following are some things about hi
 | Favourite Food        | Food that my Nana eats                   |
 | Favourite Thing to Do | Lay next to my Nana and bark at the door |
 | Favourite Person      | My Nana                                  |
-| Things she dislikes   | Bikes                                    |
+| Things he dislikes    | Bikes                                    |
 
 ::: callout-note
 Note: Wiley was adopted earlier this year by my Nana! He is pretty new to life with a lot of walks so he still barks a lot at cyclists.

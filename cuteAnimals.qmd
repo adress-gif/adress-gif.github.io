@@ -1,0 +1,6 @@
+---
+title: "Cute Animals"
+listing: 
+  contents: cuteAnimals
+  type: grid
+---
