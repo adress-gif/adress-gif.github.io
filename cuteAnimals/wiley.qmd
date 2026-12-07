@@ -1,5 +1,6 @@
 ---
 title: "My Nana's Dog"
+image: images/wiley.jpeg
 about:
   template: jolla
   image: images/wiley.jpeg
