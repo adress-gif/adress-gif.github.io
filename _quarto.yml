@@ -28,8 +28,8 @@ website:
       background: light
       collapse-level: 2
       contents:
-        - cuteAnimals/poppy.qmd
-        - cuteAnimals/wiley.qmd
+        - poppy.qmd
+        - wiley.qmd
 
 
 format:

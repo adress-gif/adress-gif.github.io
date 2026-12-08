@@ -1,0 +1,13 @@
+---
+title: "Monkey (Punch)"
+image: images/monkey.webp
+about:
+  template: jolla
+  image: images/monkey.webp
+---
+
+## Punch
+
+This is a picture of the famous Japanese macaque named Punch who lives at a zoo in Tokyo!
+
+He was originally abandoned by his mother and then became an internet sensation.

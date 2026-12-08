@@ -1,5 +1,25 @@
 [
   {
+    "objectID": "wiley.html",
+    "href": "wiley.html",
+    "title": "My Nana’s Dog",
+    "section": "",
+    "text": "This is a picture of my Nana’s dog Wiley!\nThe following are some things about him:\n\n\n\nCharacteristic\nValue\n\n\n\n\nBreed\nFrom the shelter so slightly unclear\n\n\nWeight\nApproximately 15 pounds\n\n\nFavourite Food\nFood that my Nana eats\n\n\nFavourite Thing to Do\nLay next to my Nana and bark at the door\n\n\nFavourite Person\nMy Nana\n\n\nThings he dislikes\nBikes\n\n\n\n\n\n\n\n\n\nNote\n\n\n\nNote: Wiley was adopted earlier this year by my Nana! He is pretty new to life with a lot of walks so he still barks a lot at cyclists.",
+    "crumbs": [
+      "My Nana's Dog"
+    ]
+  },
+  {
+    "objectID": "wiley.html#wiley",
+    "href": "wiley.html#wiley",
+    "title": "My Nana’s Dog",
+    "section": "",
+    "text": "This is a picture of my Nana’s dog Wiley!\nThe following are some things about him:\n\n\n\nCharacteristic\nValue\n\n\n\n\nBreed\nFrom the shelter so slightly unclear\n\n\nWeight\nApproximately 15 pounds\n\n\nFavourite Food\nFood that my Nana eats\n\n\nFavourite Thing to Do\nLay next to my Nana and bark at the door\n\n\nFavourite Person\nMy Nana\n\n\nThings he dislikes\nBikes\n\n\n\n\n\n\n\n\n\nNote\n\n\n\nNote: Wiley was adopted earlier this year by my Nana! He is pretty new to life with a lot of walks so he still barks a lot at cyclists.",
+    "crumbs": [
+      "My Nana's Dog"
+    ]
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Aislinn Dressler",
@@ -14,38 +34,18 @@
     "text": "Education\nMasters of Applied Science in Civil Engineering, UBC | 2026 - 2028\nBachelor of Civil Engineering, UVic | 2021 - 2026"
   },
   {
-    "objectID": "cuteAnimals/wiley.html",
-    "href": "cuteAnimals/wiley.html",
-    "title": "My Nana’s Dog",
+    "objectID": "cuteAnimals/monkey.html",
+    "href": "cuteAnimals/monkey.html",
+    "title": "Monkey (Punch)",
     "section": "",
-    "text": "This is a picture of my Nana’s dog Wiley!\nThe following are some things about him:\n\n\n\nCharacteristic\nValue\n\n\n\n\nBreed\nFrom the shelter so slightly unclear\n\n\nWeight\nApproximately 15 pounds\n\n\nFavourite Food\nFood that my Nana eats\n\n\nFavourite Thing to Do\nLay next to my Nana and bark at the door\n\n\nFavourite Person\nMy Nana\n\n\nThings he dislikes\nBikes\n\n\n\n\n\n\n\n\n\nNote\n\n\n\nNote: Wiley was adopted earlier this year by my Nana! He is pretty new to life with a lot of walks so he still barks a lot at cyclists.",
-    "crumbs": [
-      "My Nana's Dog"
-    ]
+    "text": "This is a picture of the famous Japanese macaque named Punch who lives at a zoo in Tokyo!\nHe was originally abandoned by his mother and then became an internet sensation."
   },
   {
-    "objectID": "cuteAnimals/wiley.html#wiley",
-    "href": "cuteAnimals/wiley.html#wiley",
-    "title": "My Nana’s Dog",
+    "objectID": "cuteAnimals/monkey.html#punch",
+    "href": "cuteAnimals/monkey.html#punch",
+    "title": "Monkey (Punch)",
     "section": "",
-    "text": "This is a picture of my Nana’s dog Wiley!\nThe following are some things about him:\n\n\n\nCharacteristic\nValue\n\n\n\n\nBreed\nFrom the shelter so slightly unclear\n\n\nWeight\nApproximately 15 pounds\n\n\nFavourite Food\nFood that my Nana eats\n\n\nFavourite Thing to Do\nLay next to my Nana and bark at the door\n\n\nFavourite Person\nMy Nana\n\n\nThings he dislikes\nBikes\n\n\n\n\n\n\n\n\n\nNote\n\n\n\nNote: Wiley was adopted earlier this year by my Nana! He is pretty new to life with a lot of walks so he still barks a lot at cyclists.",
-    "crumbs": [
-      "My Nana's Dog"
-    ]
-  },
-  {
-    "objectID": "cuteAnimals/hippo.html",
-    "href": "cuteAnimals/hippo.html",
-    "title": "Hippo (Moo Deng)",
-    "section": "",
-    "text": "This is a picture of the famous hippo Moo Deng who lives in Thailand!\nHer name means ‘bouncy pork’ or ‘bouncy pig.’"
-  },
-  {
-    "objectID": "cuteAnimals/hippo.html#moo-deng",
-    "href": "cuteAnimals/hippo.html#moo-deng",
-    "title": "Hippo (Moo Deng)",
-    "section": "",
-    "text": "This is a picture of the famous hippo Moo Deng who lives in Thailand!\nHer name means ‘bouncy pork’ or ‘bouncy pig.’"
+    "text": "This is a picture of the famous Japanese macaque named Punch who lives at a zoo in Tokyo!\nHe was originally abandoned by his mother and then became an internet sensation."
   },
   {
     "objectID": "courses.html",
@@ -69,30 +69,44 @@
     "text": "Past Courses Taken\nCivil engineering courses."
   },
   {
-    "objectID": "cuteAnimals/poppy.html",
-    "href": "cuteAnimals/poppy.html",
-    "title": "My Dog",
+    "objectID": "cuteAnimals/hippo.html",
+    "href": "cuteAnimals/hippo.html",
+    "title": "Hippo (Moo Deng)",
     "section": "",
-    "text": "This is a picture of my dog Poppy!\nThe following are some things about her:\n\n\n\n\n\n\n\nCharacteristic\nValue\n\n\n\n\nBreed\nPortuguese waterdog\n\n\nWeight\nApproximately 40 pounds\n\n\nFavourite Food\nAnything she can eat\n\n\nFavourite Thing to Do\nFollow my mom around the house and stare longingly at her\n\n\nFavourite Person\nMy mom\n\n\nThings she dislikes\nLemons, limes, lettuce (somewhat)\n\n\n\n\n\n\n\n\n\nNote\n\n\n\nNote: Poppy loves food! If you want to be her friend all you need to do is give her a treat once and she will love you forever.",
-    "crumbs": [
-      "My Dog"
-    ]
+    "text": "This is a picture of the famous hippo Moo Deng who lives in Thailand!\nHer name means ‘bouncy pork’ or ‘bouncy pig.’"
   },
   {
-    "objectID": "cuteAnimals/poppy.html#poppy",
-    "href": "cuteAnimals/poppy.html#poppy",
-    "title": "My Dog",
+    "objectID": "cuteAnimals/hippo.html#moo-deng",
+    "href": "cuteAnimals/hippo.html#moo-deng",
+    "title": "Hippo (Moo Deng)",
     "section": "",
-    "text": "This is a picture of my dog Poppy!\nThe following are some things about her:\n\n\n\n\n\n\n\nCharacteristic\nValue\n\n\n\n\nBreed\nPortuguese waterdog\n\n\nWeight\nApproximately 40 pounds\n\n\nFavourite Food\nAnything she can eat\n\n\nFavourite Thing to Do\nFollow my mom around the house and stare longingly at her\n\n\nFavourite Person\nMy mom\n\n\nThings she dislikes\nLemons, limes, lettuce (somewhat)\n\n\n\n\n\n\n\n\n\nNote\n\n\n\nNote: Poppy loves food! If you want to be her friend all you need to do is give her a treat once and she will love you forever.",
-    "crumbs": [
-      "My Dog"
-    ]
+    "text": "This is a picture of the famous hippo Moo Deng who lives in Thailand!\nHer name means ‘bouncy pork’ or ‘bouncy pig.’"
   },
   {
     "objectID": "cuteAnimals.html",
     "href": "cuteAnimals.html",
     "title": "Cute Animals",
     "section": "",
-    "text": "Hippo (Moo Deng)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMy Dog\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMy Nana’s Dog\n\n\n\n\n\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "Hippo (Moo Deng)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMonkey (Punch)\n\n\n\n\n\n\n\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "poppy.html",
+    "href": "poppy.html",
+    "title": "My Dog",
+    "section": "",
+    "text": "This is a picture of my dog Poppy!\nThe following are some things about her:\n\n\n\n\n\n\n\nCharacteristic\nValue\n\n\n\n\nBreed\nPortuguese waterdog\n\n\nWeight\nApproximately 40 pounds\n\n\nFavourite Food\nAnything she can eat\n\n\nFavourite Thing to Do\nFollow my mom around the house and stare longingly at her\n\n\nFavourite Person\nMy mom\n\n\nThings she dislikes\nLemons, limes, lettuce (somewhat)\n\n\n\n\n\n\n\n\n\nNote\n\n\n\nNote: Poppy loves food! If you want to be her friend all you need to do is give her a treat once and she will love you forever.",
+    "crumbs": [
+      "My Dog"
+    ]
+  },
+  {
+    "objectID": "poppy.html#poppy",
+    "href": "poppy.html#poppy",
+    "title": "My Dog",
+    "section": "",
+    "text": "This is a picture of my dog Poppy!\nThe following are some things about her:\n\n\n\n\n\n\n\nCharacteristic\nValue\n\n\n\n\nBreed\nPortuguese waterdog\n\n\nWeight\nApproximately 40 pounds\n\n\nFavourite Food\nAnything she can eat\n\n\nFavourite Thing to Do\nFollow my mom around the house and stare longingly at her\n\n\nFavourite Person\nMy mom\n\n\nThings she dislikes\nLemons, limes, lettuce (somewhat)\n\n\n\n\n\n\n\n\n\nNote\n\n\n\nNote: Poppy loves food! If you want to be her friend all you need to do is give her a treat once and she will love you forever.",
+    "crumbs": [
+      "My Dog"
+    ]
   }
 ]
